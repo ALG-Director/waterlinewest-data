@@ -1,8 +1,8 @@
 {
   "module": "snowpack_basins",
   "title": "Upper Colorado Basin Snowpack",
-  "as_of": "2026-12-12",
-  "generated_at_display": "December 13, 2026, 9:22 PM Arizona time",
+  "as_of": "2026-12-14",
+  "generated_at_display": "December 15, 2026, 3:46 AM Arizona time",
   "normals_window": "1991-2020",
   "min_normal_years": 10,
   "method": "Basin index = sum(current SWE) / sum(per-station 1991-2020 median SWE) across reporting SNOTEL stations with at least 10 years of record in that window. Current values and history are pulled from the NRCS AWDB REST /data endpoint; medians are computed by WaterLineWest.",
@@ -11,12 +11,12 @@
   "provisional": true,
   "compiled": {
     "label": "Entire Upper Colorado",
-    "index_pct": 91,
-    "display_value": "91%",
+    "index_pct": 90,
+    "display_value": "90%",
     "note": "of median",
     "band": "near",
-    "current_swe_in": 453.4,
-    "median_swe_in": 500.9,
+    "current_swe_in": 480.6,
+    "median_swe_in": 531.6,
     "sites": 117
   },
   "basins": [
@@ -25,15 +25,15 @@
       "huc4": "1401",
       "index_pct": 71,
       "band": "below",
-      "current_swe_in": 87.9,
-      "median_swe_in": 124.0,
+      "current_swe_in": 93.6,
+      "median_swe_in": 132.0,
       "sites_reporting": 27,
       "distribution_pct": {
-        "min": 39,
-        "q25": 85,
-        "median": 107,
-        "q75": 118,
-        "max": 163
+        "min": 41,
+        "q25": 91,
+        "median": 104,
+        "q75": 115,
+        "max": 158
       },
       "status": null,
       "stations": [
@@ -41,169 +41,169 @@
           "triplet": "485:CO:SNTL",
           "name": "Fremont Pass",
           "elev": 11310.0,
-          "cur": 3.4,
-          "median": 5.1,
+          "cur": 3.5,
+          "median": 5.2,
           "pct": 67
         },
         {
           "triplet": "335:CO:SNTL",
           "name": "Berthoud Summit",
           "elev": 11300.0,
-          "cur": 3.5,
-          "median": 5.0,
-          "pct": 70
+          "cur": 3.9,
+          "median": 5.3,
+          "pct": 74
         },
         {
           "triplet": "505:CO:SNTL",
           "name": "Grizzly Peak",
           "elev": 11110.0,
-          "cur": 2.4,
-          "median": 5.6,
-          "pct": 43
+          "cur": 2.7,
+          "median": 6.1,
+          "pct": 44
         },
         {
           "triplet": "1030:CO:SNTL",
           "name": "Arapaho Ridge",
           "elev": 10960.0,
-          "cur": 4.4,
-          "median": 7.0,
-          "pct": 62
+          "cur": 4.7,
+          "median": 7.4,
+          "pct": 64
         },
         {
           "triplet": "345:CO:SNTL",
           "name": "Bison Lake",
           "elev": 10950.0,
-          "cur": 6.9,
-          "median": 7.5,
-          "pct": 92
+          "cur": 7.1,
+          "median": 7.6,
+          "pct": 93
         },
         {
           "triplet": "565:CO:SNTL",
           "name": "Lake Irene",
           "elev": 10680.0,
-          "cur": 3.6,
-          "median": 6.3,
-          "pct": 57
+          "cur": 3.9,
+          "median": 7.2,
+          "pct": 54
         },
         {
           "triplet": "737:CO:SNTL",
           "name": "Schofield Pass",
           "elev": 10640.0,
           "cur": 8.6,
-          "median": 9.4,
-          "pct": 91
+          "median": 10.2,
+          "pct": 84
         },
         {
           "triplet": "542:CO:SNTL",
           "name": "Independence Pass",
           "elev": 10570.0,
-          "cur": 4.9,
-          "median": 5.6,
-          "pct": 88
+          "cur": 5.2,
+          "median": 5.7,
+          "pct": 91
         },
         {
           "triplet": "1120:CO:SNTL",
           "name": "Elliot Ridge",
           "elev": 10550.0,
-          "cur": 2.9,
-          "median": 4.1,
-          "pct": 71
+          "cur": 3.2,
+          "median": 4.8,
+          "pct": 67
         },
         {
           "triplet": "547:CO:SNTL",
           "name": "Ivanhoe",
           "elev": 10540.0,
-          "cur": 4.9,
-          "median": 4.6,
-          "pct": 107
+          "cur": 5.1,
+          "median": 4.9,
+          "pct": 104
         },
         {
           "triplet": "415:CO:SNTL",
           "name": "Copper Mountain",
           "elev": 10500.0,
-          "cur": 2.2,
-          "median": 4.5,
-          "pct": 49
+          "cur": 2.4,
+          "median": 4.7,
+          "pct": 51
         },
         {
           "triplet": "970:CO:SNTL",
           "name": "Jones Pass",
           "elev": 10430.0,
-          "cur": 2.4,
-          "median": 4.3,
-          "pct": 56
+          "cur": 2.7,
+          "median": 4.7,
+          "pct": 57
         },
         {
           "triplet": "842:CO:SNTL",
           "name": "Vail Mountain",
           "elev": 10290.0,
-          "cur": 2.7,
-          "median": 5.4,
-          "pct": 50
+          "cur": 3.0,
+          "median": 5.8,
+          "pct": 52
         },
         {
           "triplet": "622:CO:SNTL",
           "name": "Mesa Lakes",
           "elev": 10160.0,
-          "cur": 4.1,
-          "median": 4.5,
-          "pct": 91
+          "cur": 4.3,
+          "median": 4.8,
+          "pct": 90
         },
         {
           "triplet": "1101:CO:SNTL",
           "name": "Chapman Tunnel",
           "elev": 10090.0,
-          "cur": 3.6,
-          "median": 4.4,
-          "pct": 82
+          "cur": 3.8,
+          "median": 4.9,
+          "pct": 78
         },
         {
           "triplet": "556:CO:SNTL",
           "name": "Kiln",
           "elev": 9610.0,
-          "cur": 3.7,
-          "median": 3.4,
-          "pct": 109
+          "cur": 3.8,
+          "median": 3.6,
+          "pct": 106
         },
         {
           "triplet": "869:CO:SNTL",
           "name": "Willow Creek Pass",
           "elev": 9520.0,
-          "cur": 2.6,
+          "cur": 2.9,
           "median": 4.7,
-          "pct": 55
+          "pct": 62
         },
         {
           "triplet": "1040:CO:SNTL",
           "name": "Mccoy Park",
           "elev": 9500.0,
-          "cur": 2.2,
-          "median": 3.8,
-          "pct": 58
+          "cur": 2.4,
+          "median": 4.1,
+          "pct": 59
         },
         {
           "triplet": "802:CO:SNTL",
           "name": "Summit Ranch",
           "elev": 9350.0,
-          "cur": 2.3,
-          "median": 3.2,
-          "pct": 72
+          "cur": 2.4,
+          "median": 3.4,
+          "pct": 71
         },
         {
           "triplet": "913:CO:SNTL",
           "name": "Buffalo Park",
           "elev": 9240.0,
-          "cur": 2.1,
-          "median": 4.3,
-          "pct": 49
+          "cur": 2.2,
+          "median": 4.4,
+          "pct": 50
         },
         {
           "triplet": "669:CO:SNTL",
           "name": "North Lost Trail",
           "elev": 9190.0,
-          "cur": 4.3,
-          "median": 4.6,
-          "pct": 93
+          "cur": 4.4,
+          "median": 5.4,
+          "pct": 81
         },
         {
           "triplet": "688:CO:SNTL",
@@ -217,58 +217,58 @@
           "triplet": "1014:CO:SNTL",
           "name": "Middle Fork Camp",
           "elev": 8960.0,
-          "cur": 1.8,
+          "cur": 2.1,
           "median": 3.6,
-          "pct": 50
+          "pct": 58
         },
         {
           "triplet": "607:CO:SNTL",
           "name": "Lynx Pass",
           "elev": 8910.0,
-          "cur": 1.8,
+          "cur": 2.0,
           "median": 3.2,
-          "pct": 56
+          "pct": 62
         },
         {
           "triplet": "793:CO:SNTL",
           "name": "Stillwater Creek",
           "elev": 8760.0,
-          "cur": 0.5,
-          "median": 2.3,
-          "pct": 22
+          "cur": 1.0,
+          "median": 2.5,
+          "pct": 40
         },
         {
           "triplet": "658:CO:SNTL",
           "name": "Nast Lake",
           "elev": 8710.0,
-          "cur": 2.8,
-          "median": 2.0,
-          "pct": 140
+          "cur": 2.9,
+          "median": 2.1,
+          "pct": 138
         },
         {
           "triplet": "1041:CO:SNTL",
           "name": "Beaver Ck Village",
           "elev": 8530.0,
-          "cur": 2.0,
-          "median": 3.4,
-          "pct": 59
+          "cur": 2.1,
+          "median": 3.5,
+          "pct": 60
         }
       ]
     },
     {
       "name": "Gunnison",
       "huc4": "1402",
-      "index_pct": 91,
+      "index_pct": 88,
       "band": "near",
-      "current_swe_in": 38.5,
-      "median_swe_in": 42.2,
+      "current_swe_in": 40.1,
+      "median_swe_in": 45.6,
       "sites_reporting": 10,
       "distribution_pct": {
-        "min": 31,
-        "q25": 85,
-        "median": 100,
-        "q75": 119,
-        "max": 206
+        "min": 33,
+        "q25": 83,
+        "median": 99,
+        "q75": 121,
+        "max": 195
       },
       "status": null,
       "stations": [
@@ -276,32 +276,32 @@
           "triplet": "762:CO:SNTL",
           "name": "Slumgullion",
           "elev": 11560.0,
-          "cur": 8.2,
+          "cur": 8.3,
           "median": 5.2,
-          "pct": 158
+          "pct": 160
         },
         {
           "triplet": "701:CO:SNTL",
           "name": "Porphyry Creek",
           "elev": 10790.0,
           "cur": 5.2,
-          "median": 4.4,
-          "pct": 118
+          "median": 4.6,
+          "pct": 113
         },
         {
           "triplet": "1141:CO:SNTL",
           "name": "Upper Taylor",
           "elev": 10710.0,
-          "cur": 4.1,
-          "median": 3.3,
-          "pct": 124
+          "cur": 4.3,
+          "median": 4.2,
+          "pct": 102
         },
         {
           "triplet": "380:CO:SNTL",
           "name": "Butte",
           "elev": 10190.0,
-          "cur": 2.9,
-          "median": 3.9,
+          "cur": 3.1,
+          "median": 4.2,
           "pct": 74
         },
         {
@@ -309,65 +309,65 @@
           "name": "Park Reservoir",
           "elev": 9990.0,
           "cur": 5.9,
-          "median": 7.0,
-          "pct": 84
+          "median": 7.6,
+          "pct": 78
         },
         {
           "triplet": "675:CO:SNTL",
           "name": "Overland Res.",
           "elev": 9890.0,
-          "cur": 1.3,
-          "median": 3.6,
-          "pct": 36
+          "cur": 1.5,
+          "median": 4.1,
+          "pct": 37
         },
         {
           "triplet": "538:CO:SNTL",
           "name": "Idarado",
           "elev": 9780.0,
-          "cur": 3.0,
-          "median": 3.9,
-          "pct": 77
+          "cur": 3.2,
+          "median": 4.0,
+          "pct": 80
         },
         {
           "triplet": "680:CO:SNTL",
           "name": "Park Cone",
           "elev": 9600.0,
-          "cur": 2.2,
-          "median": 2.8,
-          "pct": 79
+          "cur": 2.5,
+          "median": 2.9,
+          "pct": 86
         },
         {
           "triplet": "409:CO:SNTL",
           "name": "Columbine Pass",
           "elev": 9160.0,
-          "cur": 2.9,
-          "median": 3.8,
-          "pct": 76
+          "cur": 3.1,
+          "median": 4.0,
+          "pct": 78
         },
         {
           "triplet": "618:CO:SNTL",
           "name": "Mc Clure Pass",
           "elev": 8760.0,
-          "cur": 2.8,
-          "median": 4.3,
-          "pct": 65
+          "cur": 3.0,
+          "median": 4.8,
+          "pct": 62
         }
       ]
     },
     {
       "name": "Upper Colorado-Dolores",
       "huc4": "1403",
-      "index_pct": 88,
+      "index_pct": 87,
       "band": "near",
-      "current_swe_in": 20.8,
-      "median_swe_in": 23.6,
+      "current_swe_in": 21.7,
+      "median_swe_in": 24.9,
       "sites_reporting": 6,
       "distribution_pct": {
-        "min": 14,
-        "q25": 79,
-        "median": 103,
-        "q75": 129,
-        "max": 240
+        "min": 15,
+        "q25": 81,
+        "median": 98,
+        "q75": 125,
+        "max": 224
       },
       "status": null,
       "stations": [
@@ -375,66 +375,66 @@
           "triplet": "1060:CO:SNTL",
           "name": "Sharkstooth",
           "elev": 10730.0,
-          "cur": 4.9,
+          "cur": 5.4,
           "median": 4.9,
-          "pct": 100
+          "pct": 110
         },
         {
           "triplet": "465:CO:SNTL",
           "name": "El Diente Peak",
           "elev": 10210.0,
           "cur": 2.6,
-          "median": 3.1,
-          "pct": 84
+          "median": 3.5,
+          "pct": 74
         },
         {
           "triplet": "586:CO:SNTL",
           "name": "Lizard Head Pass",
           "elev": 10190.0,
-          "cur": 4.2,
-          "median": 4.6,
-          "pct": 91
+          "cur": 4.3,
+          "median": 4.9,
+          "pct": 88
         },
         {
           "triplet": "589:CO:SNTL",
           "name": "Lone Cone",
           "elev": 9730.0,
           "cur": 3.3,
-          "median": 4.7,
-          "pct": 70
+          "median": 4.9,
+          "pct": 67
         },
         {
           "triplet": "572:UT:SNTL",
           "name": "Lasal Mountain",
           "elev": 9580.0,
-          "cur": 3.5,
-          "median": 3.2,
-          "pct": 109
+          "cur": 3.6,
+          "median": 3.5,
+          "pct": 103
         },
         {
           "triplet": "739:CO:SNTL",
           "name": "Scotch Creek",
           "elev": 9160.0,
-          "cur": 2.3,
-          "median": 3.1,
-          "pct": 74
+          "cur": 2.5,
+          "median": 3.2,
+          "pct": 78
         }
       ]
     },
     {
       "name": "Upper Green",
       "huc4": "1404",
-      "index_pct": 88,
+      "index_pct": 90,
       "band": "near",
-      "current_swe_in": 71.2,
-      "median_swe_in": 81.2,
+      "current_swe_in": 77.0,
+      "median_swe_in": 86.0,
       "sites_reporting": 20,
       "distribution_pct": {
-        "min": 59,
-        "q25": 84,
-        "median": 102,
-        "q75": 122,
-        "max": 197
+        "min": 56,
+        "q25": 83,
+        "median": 100,
+        "q75": 123,
+        "max": 195
       },
       "status": null,
       "stations": [
@@ -442,41 +442,41 @@
           "triplet": "1117:UT:SNTL",
           "name": "Spirit Lk",
           "elev": 10240.0,
-          "cur": 6.8,
-          "median": 3.8,
-          "pct": 179
+          "cur": 7.1,
+          "median": 4.2,
+          "pct": 169
         },
         {
           "triplet": "790:UT:SNTL",
           "name": "Steel Creek Park",
           "elev": 10140.0,
-          "cur": 4.0,
-          "median": 4.7,
-          "pct": 85
+          "cur": 4.2,
+          "median": 4.9,
+          "pct": 86
         },
         {
           "triplet": "521:UT:SNTL",
           "name": "Hewinta",
           "elev": 9510.0,
-          "cur": 1.4,
-          "median": 2.5,
+          "cur": 1.5,
+          "median": 2.7,
           "pct": 56
         },
         {
           "triplet": "468:WY:SNTL",
           "name": "Elkhart Park G.S.",
           "elev": 9410.0,
-          "cur": 4.3,
-          "median": 3.8,
-          "pct": 113
+          "cur": 4.5,
+          "median": 4.0,
+          "pct": 112
         },
         {
           "triplet": "544:WY:SNTL",
           "name": "Indian Creek",
           "elev": 9400.0,
-          "cur": 5.4,
-          "median": 6.6,
-          "pct": 82
+          "cur": 5.8,
+          "median": 7.6,
+          "pct": 76
         },
         {
           "triplet": "1133:WY:SNTL",
@@ -490,130 +490,130 @@
           "triplet": "1163:UT:SNTL",
           "name": "EF Blacks Fork GS",
           "elev": 9360.0,
-          "cur": 1.7,
-          "median": 2.6,
-          "pct": 65
+          "cur": 2.0,
+          "median": 2.9,
+          "pct": 70
         },
         {
           "triplet": "528:UT:SNTL",
           "name": "Hole-in-Rock",
           "elev": 9170.0,
-          "cur": 1.2,
+          "cur": 1.4,
           "median": 2.1,
-          "pct": 57
+          "pct": 67
         },
         {
           "triplet": "522:UT:SNTL",
           "name": "Hickerson Park",
           "elev": 9120.0,
-          "cur": 1.7,
+          "cur": 2.0,
           "median": 2.0,
-          "pct": 85
+          "pct": 100
         },
         {
           "triplet": "342:WY:SNTL",
           "name": "Big Sandy Opening",
           "elev": 9100.0,
-          "cur": 4.9,
-          "median": 4.2,
-          "pct": 117
+          "cur": 5.1,
+          "median": 4.3,
+          "pct": 119
         },
         {
           "triplet": "779:WY:SNTL",
           "name": "Spring Creek Divide",
           "elev": 9020.0,
-          "cur": 5.8,
-          "median": 7.1,
-          "pct": 82
+          "cur": 6.3,
+          "median": 7.5,
+          "pct": 84
         },
         {
           "triplet": "1162:UT:SNTL",
           "name": "Blacks Fork Jct",
           "elev": 8880.0,
-          "cur": 2.7,
-          "median": 2.3,
-          "pct": 117
+          "cur": 2.9,
+          "median": 2.5,
+          "pct": 118
         },
         {
           "triplet": "353:WY:SNTL",
           "name": "Blind Bull Sum",
           "elev": 8880.0,
-          "cur": 5.2,
-          "median": 7.1,
-          "pct": 73
+          "cur": 5.7,
+          "median": 7.2,
+          "pct": 79
         },
         {
           "triplet": "831:WY:SNTL",
           "name": "Triple Peak",
           "elev": 8520.0,
-          "cur": 5.8,
-          "median": 6.4,
+          "cur": 6.3,
+          "median": 6.9,
           "pct": 91
         },
         {
           "triplet": "661:WY:SNTL",
           "name": "New Fork Lake",
           "elev": 8380.0,
-          "cur": 2.4,
-          "median": 3.4,
-          "pct": 71
+          "cur": 2.8,
+          "median": 3.5,
+          "pct": 80
         },
         {
           "triplet": "554:WY:SNTL",
           "name": "Kelley R.S.",
           "elev": 8240.0,
-          "cur": 3.5,
-          "median": 4.1,
-          "pct": 85
+          "cur": 3.8,
+          "median": 4.4,
+          "pct": 86
         },
         {
           "triplet": "597:WY:SNTL",
           "name": "Loomis Park",
           "elev": 8240.0,
-          "cur": 3.3,
-          "median": 4.3,
-          "pct": 77
+          "cur": 3.5,
+          "median": 4.6,
+          "pct": 76
         },
         {
           "triplet": "765:WY:SNTL",
           "name": "Snider Basin",
           "elev": 8080.0,
-          "cur": 2.7,
+          "cur": 2.9,
           "median": 3.4,
-          "pct": 79
+          "pct": 85
         },
         {
           "triplet": "509:WY:SNTL",
           "name": "Hams Fork",
           "elev": 7860.0,
-          "cur": 2.4,
-          "median": 3.0,
-          "pct": 80
+          "cur": 2.9,
+          "median": 3.2,
+          "pct": 91
         },
         {
           "triplet": "555:WY:SNTL",
           "name": "Kendall R.S.",
           "elev": 7790.0,
-          "cur": 2.9,
-          "median": 3.6,
-          "pct": 81
+          "cur": 3.2,
+          "median": 3.9,
+          "pct": 82
         }
       ]
     },
     {
       "name": "Yampa / White",
       "huc4": "1405",
-      "index_pct": 62,
+      "index_pct": 66,
       "band": "below",
-      "current_swe_in": 51.6,
-      "median_swe_in": 83.4,
+      "current_swe_in": 58.2,
+      "median_swe_in": 88.8,
       "sites_reporting": 15,
       "distribution_pct": {
-        "min": 49,
-        "q25": 81,
+        "min": 54,
+        "q25": 84,
         "median": 99,
-        "q75": 124,
-        "max": 189
+        "q75": 117,
+        "max": 187
       },
       "status": null,
       "stations": [
@@ -621,138 +621,138 @@
           "triplet": "825:CO:SNTL",
           "name": "Tower",
           "elev": 10610.0,
-          "cur": 7.6,
-          "median": 13.0,
-          "pct": 58
+          "cur": 8.3,
+          "median": 13.4,
+          "pct": 62
         },
         {
           "triplet": "717:CO:SNTL",
           "name": "Ripple Creek",
           "elev": 10340.0,
-          "cur": 3.7,
-          "median": 7.5,
-          "pct": 49
+          "cur": 4.2,
+          "median": 8.3,
+          "pct": 51
         },
         {
           "triplet": "827:CO:SNTL",
           "name": "Trapper Lake",
           "elev": 9750.0,
-          "cur": 2.7,
-          "median": 4.6,
-          "pct": 59
+          "cur": 3.3,
+          "median": 5.0,
+          "pct": 66
         },
         {
           "triplet": "709:CO:SNTL",
           "name": "Rabbit Ears",
           "elev": 9390.0,
-          "cur": 3.4,
-          "median": 6.5,
+          "cur": 3.7,
+          "median": 7.1,
           "pct": 52
         },
         {
           "triplet": "940:CO:SNTL",
           "name": "Lost Dog",
           "elev": 9350.0,
-          "cur": 3.7,
-          "median": 5.4,
-          "pct": 69
+          "cur": 4.3,
+          "median": 5.7,
+          "pct": 76
         },
         {
           "triplet": "378:CO:SNTL",
           "name": "Burro Mountain",
           "elev": 9290.0,
-          "cur": 3.5,
-          "median": 4.3,
-          "pct": 81
+          "cur": 3.8,
+          "median": 4.6,
+          "pct": 83
         },
         {
           "triplet": "1061:CO:SNTL",
           "name": "Bear River",
           "elev": 9100.0,
-          "cur": 1.8,
-          "median": 3.1,
-          "pct": 58
-        },
-        {
-          "triplet": "426:CO:SNTL",
-          "name": "Crosho",
-          "elev": 8960.0,
           "cur": 2.0,
           "median": 3.4,
           "pct": 59
         },
         {
+          "triplet": "426:CO:SNTL",
+          "name": "Crosho",
+          "elev": 8960.0,
+          "cur": 2.2,
+          "median": 3.6,
+          "pct": 61
+        },
+        {
           "triplet": "859:WY:SNTL",
           "name": "Whiskey Park",
           "elev": 8950.0,
-          "cur": 4.7,
-          "median": 7.2,
-          "pct": 65
+          "cur": 5.2,
+          "median": 7.5,
+          "pct": 69
         },
         {
           "triplet": "1047:WY:SNTL",
           "name": "Little Snake River",
           "elev": 8930.0,
-          "cur": 4.7,
-          "median": 6.3,
-          "pct": 75
+          "cur": 5.3,
+          "median": 6.9,
+          "pct": 76
         },
         {
           "triplet": "467:CO:SNTL",
           "name": "Elk River",
           "elev": 8710.0,
-          "cur": 2.8,
-          "median": 4.5,
-          "pct": 62
+          "cur": 3.2,
+          "median": 4.8,
+          "pct": 67
         },
         {
           "triplet": "449:WY:SNTL",
           "name": "Divide Peak",
           "elev": 8700.0,
-          "cur": 3.9,
-          "median": 5.7,
-          "pct": 68
+          "cur": 4.3,
+          "median": 5.8,
+          "pct": 74
         },
         {
           "triplet": "457:CO:SNTL",
           "name": "Dry Lake",
           "elev": 8240.0,
-          "cur": 3.2,
-          "median": 6.0,
-          "pct": 53
+          "cur": 3.6,
+          "median": 6.3,
+          "pct": 57
         },
         {
           "triplet": "732:WY:SNTL",
           "name": "Sandstone RS",
           "elev": 8150.0,
-          "cur": 2.2,
-          "median": 3.2,
-          "pct": 69
+          "cur": 2.7,
+          "median": 3.4,
+          "pct": 79
         },
         {
           "triplet": "317:WY:SNTL",
           "name": "Battle Mountain",
           "elev": 7460.0,
-          "cur": 1.7,
-          "median": 2.7,
-          "pct": 63
+          "cur": 2.1,
+          "median": 3.0,
+          "pct": 70
         }
       ]
     },
     {
       "name": "Lower Green / Duchesne",
       "huc4": "1406",
-      "index_pct": 144,
+      "index_pct": 143,
       "band": "above",
-      "current_swe_in": 92.9,
-      "median_swe_in": 64.7,
+      "current_swe_in": 97.7,
+      "median_swe_in": 68.3,
       "sites_reporting": 20,
       "distribution_pct": {
-        "min": 32,
-        "q25": 78,
-        "median": 102,
-        "q75": 121,
-        "max": 232
+        "min": 36,
+        "q25": 81,
+        "median": 100,
+        "q75": 120,
+        "max": 227
       },
       "status": null,
       "stations": [
@@ -760,41 +760,41 @@
           "triplet": "481:UT:SNTL",
           "name": "Five Points Lake",
           "elev": 10920.0,
-          "cur": 8.0,
-          "median": 4.8,
-          "pct": 167
+          "cur": 8.3,
+          "median": 4.9,
+          "pct": 169
         },
         {
           "triplet": "513:UT:SNTL",
           "name": "Lakefork Basin",
           "elev": 10890.0,
-          "cur": 6.9,
-          "median": 5.6,
-          "pct": 123
+          "cur": 7.2,
+          "median": 6.2,
+          "pct": 116
         },
         {
           "triplet": "368:UT:SNTL",
           "name": "Brown Duck",
           "elev": 10570.0,
-          "cur": 10.0,
-          "median": 5.4,
+          "cur": 10.2,
+          "median": 5.5,
           "pct": 185
         },
         {
           "triplet": "396:UT:SNTL",
           "name": "Chepeta",
           "elev": 10490.0,
-          "cur": 8.0,
-          "median": 3.9,
-          "pct": 205
+          "cur": 8.3,
+          "median": 4.4,
+          "pct": 189
         },
         {
           "triplet": "566:UT:SNTL",
           "name": "Lakefork #1",
           "elev": 10120.0,
-          "cur": 6.5,
-          "median": 3.9,
-          "pct": 167
+          "cur": 6.8,
+          "median": 4.0,
+          "pct": 170
         },
         {
           "triplet": "742:UT:SNTL",
@@ -808,113 +808,113 @@
           "triplet": "643:UT:SNTL",
           "name": "Mosby Mtn.",
           "elev": 9550.0,
-          "cur": 6.1,
+          "cur": 6.3,
           "median": 3.4,
-          "pct": 179
+          "pct": 185
         },
         {
           "triplet": "833:UT:SNTL",
           "name": "Trout Creek",
           "elev": 9440.0,
-          "cur": 3.2,
-          "median": 2.2,
-          "pct": 145
+          "cur": 3.4,
+          "median": 2.4,
+          "pct": 142
         },
         {
           "triplet": "371:UT:SNTL",
           "name": "Buck Flat",
           "elev": 9410.0,
-          "cur": 3.3,
-          "median": 4.0,
-          "pct": 82
+          "cur": 3.8,
+          "median": 4.1,
+          "pct": 93
         },
         {
           "triplet": "543:UT:SNTL",
           "name": "Wilbur Bench",
           "elev": 9170.0,
-          "cur": 3.9,
-          "median": 2.6,
+          "cur": 4.2,
+          "median": 2.8,
           "pct": 150
         },
         {
           "triplet": "714:UT:SNTL",
           "name": "Red Pine Ridge",
           "elev": 8990.0,
-          "cur": 2.9,
+          "cur": 3.1,
           "median": 3.2,
-          "pct": 91
+          "pct": 97
         },
         {
           "triplet": "559:UT:SNTL",
           "name": "Kings Cabin",
           "elev": 8740.0,
-          "cur": 4.4,
+          "cur": 4.6,
           "median": 2.4,
-          "pct": 183
+          "pct": 192
         },
         {
           "triplet": "1097:UT:SNTL",
           "name": "Timberline",
           "elev": 8720.0,
           "cur": 5.3,
-          "median": 1.9,
-          "pct": 279
+          "median": 2.5,
+          "pct": 212
         },
         {
           "triplet": "864:UT:SNTL",
           "name": "White River #1",
           "elev": 8620.0,
-          "cur": 2.9,
-          "median": 2.9,
-          "pct": 100
+          "cur": 3.1,
+          "median": 3.0,
+          "pct": 103
         },
         {
           "triplet": "1116:UT:SNTL",
           "name": "Lakefork #3",
           "elev": 8430.0,
-          "cur": 3.3,
-          "median": 1.8,
-          "pct": 183
+          "cur": 3.4,
+          "median": 2.0,
+          "pct": 170
         },
         {
           "triplet": "461:UT:SNTL",
           "name": "East Willow Creek",
           "elev": 8300.0,
-          "cur": 1.1,
-          "median": 1.8,
-          "pct": 61
+          "cur": 2.2,
+          "median": 1.9,
+          "pct": 116
         },
         {
           "triplet": "795:UT:SNTL",
           "name": "Strawberry Divide",
           "elev": 8100.0,
-          "cur": 2.8,
-          "median": 3.1,
-          "pct": 90
+          "cur": 2.9,
+          "median": 3.3,
+          "pct": 88
         },
         {
           "triplet": "435:UT:SNTL",
           "name": "Daniels-Strawberry",
           "elev": 8010.0,
           "cur": 3.2,
-          "median": 3.3,
-          "pct": 97
+          "median": 3.4,
+          "pct": 94
         },
         {
           "triplet": "432:UT:SNTL",
           "name": "Currant Creek",
           "elev": 7920.0,
-          "cur": 3.4,
-          "median": 2.4,
-          "pct": 142
+          "cur": 3.6,
+          "median": 2.6,
+          "pct": 138
         },
         {
           "triplet": "720:UT:SNTL",
           "name": "Rock Creek",
           "elev": 7880.0,
-          "cur": 2.9,
-          "median": 2.1,
-          "pct": 138
+          "cur": 3.0,
+          "median": 2.3,
+          "pct": 130
         }
       ]
     },
@@ -923,15 +923,15 @@
       "huc4": "1407",
       "index_pct": 101,
       "band": "near",
-      "current_swe_in": 9.4,
-      "median_swe_in": 9.3,
+      "current_swe_in": 9.9,
+      "median_swe_in": 9.8,
       "sites_reporting": 4,
       "distribution_pct": {
         "min": 0,
-        "q25": 77,
-        "median": 110,
-        "q75": 126,
-        "max": 225
+        "q25": 82,
+        "median": 107,
+        "q75": 118,
+        "max": 214
       },
       "status": null,
       "stations": [
@@ -939,50 +939,50 @@
           "triplet": "452:UT:SNTL",
           "name": "Donkey Reservoir",
           "elev": 9800.0,
-          "cur": 2.0,
+          "cur": 2.1,
           "median": 2.0,
-          "pct": 100
+          "pct": 105
         },
         {
           "triplet": "348:UT:SNTL",
           "name": "Black Flat-U.M. Ck",
           "elev": 9420.0,
-          "cur": 2.6,
-          "median": 2.3,
-          "pct": 113
+          "cur": 2.8,
+          "median": 2.6,
+          "pct": 108
         },
         {
           "triplet": "444:UT:SNTL",
           "name": "Dills Camp",
           "elev": 9240.0,
-          "cur": 3.2,
-          "median": 2.9,
-          "pct": 110
+          "cur": 3.3,
+          "median": 3.1,
+          "pct": 106
         },
         {
           "triplet": "1149:UT:SNTL",
           "name": "Fish Lake Utah",
           "elev": 8780.0,
-          "cur": 1.6,
+          "cur": 1.7,
           "median": 2.1,
-          "pct": 76
+          "pct": 81
         }
       ]
     },
     {
       "name": "San Juan",
       "huc4": "1408",
-      "index_pct": 112,
+      "index_pct": 108,
       "band": "near",
-      "current_swe_in": 81.1,
-      "median_swe_in": 72.5,
+      "current_swe_in": 82.4,
+      "median_swe_in": 76.2,
       "sites_reporting": 15,
       "distribution_pct": {
-        "min": 17,
-        "q25": 71,
-        "median": 103,
+        "min": 19,
+        "q25": 75,
+        "median": 102,
         "q75": 148,
-        "max": 230
+        "max": 224
       },
       "status": null,
       "stations": [
@@ -998,56 +998,56 @@
           "triplet": "713:CO:SNTL",
           "name": "Red Mountain Pass",
           "elev": 11060.0,
-          "cur": 10.5,
-          "median": 6.7,
-          "pct": 157
+          "cur": 10.7,
+          "median": 7.1,
+          "pct": 151
         },
         {
           "triplet": "874:CO:SNTL",
           "name": "Wolf Creek Summit",
           "elev": 10930.0,
-          "cur": 12.1,
-          "median": 9.9,
-          "pct": 122
+          "cur": 12.0,
+          "median": 10.0,
+          "pct": 120
         },
         {
           "triplet": "904:CO:SNTL",
           "name": "Columbus Basin",
           "elev": 10780.0,
-          "cur": 6.6,
-          "median": 6.6,
-          "pct": 100
+          "cur": 7.0,
+          "median": 6.7,
+          "pct": 104
         },
         {
           "triplet": "843:CO:SNTL",
           "name": "Vallecito",
           "elev": 10740.0,
           "cur": 4.2,
-          "median": 4.0,
-          "pct": 105
+          "median": 4.8,
+          "pct": 88
         },
         {
           "triplet": "1160:CO:SNTL",
           "name": "Weminuche Creek",
           "elev": 10730.0,
-          "cur": 6.7,
-          "median": 3.1,
-          "pct": 213
+          "cur": 6.6,
+          "median": 3.9,
+          "pct": 169
         },
         {
           "triplet": "780:CO:SNTL",
           "name": "Spud Mountain",
           "elev": 10660.0,
-          "cur": 7.2,
-          "median": 6.1,
-          "pct": 118
+          "cur": 7.4,
+          "median": 6.3,
+          "pct": 117
         },
         {
           "triplet": "632:CO:SNTL",
           "name": "Molas Lake",
           "elev": 10610.0,
-          "cur": 5.3,
-          "median": 5.1,
+          "cur": 5.4,
+          "median": 5.2,
           "pct": 104
         },
         {
@@ -1062,49 +1062,49 @@
           "triplet": "629:CO:SNTL",
           "name": "Mineral Creek",
           "elev": 10030.0,
-          "cur": 4.6,
-          "median": 4.1,
-          "pct": 112
+          "cur": 4.7,
+          "median": 4.3,
+          "pct": 109
         },
         {
           "triplet": "905:CO:SNTL",
           "name": "Mancos",
           "elev": 10020.0,
           "cur": 2.7,
-          "median": 4.0,
-          "pct": 68
+          "median": 4.1,
+          "pct": 66
         },
         {
           "triplet": "1143:AZ:SNTL",
           "name": "Beaver Spring",
           "elev": 9240.0,
           "cur": 1.0,
-          "median": 2.3,
-          "pct": 43
+          "median": 2.6,
+          "pct": 38
         },
         {
           "triplet": "1138:NM:SNTL",
           "name": "Navajo Whiskey Ck",
           "elev": 9050.0,
-          "cur": 1.3,
-          "median": 1.9,
-          "pct": 68
+          "cur": 1.5,
+          "median": 2.3,
+          "pct": 65
         },
         {
           "triplet": "387:CO:SNTL",
           "name": "Cascade #2",
           "elev": 8990.0,
-          "cur": 1.8,
-          "median": 2.7,
-          "pct": 67
+          "cur": 1.9,
+          "median": 2.8,
+          "pct": 68
         },
         {
           "triplet": "383:UT:SNTL",
           "name": "Camp Jackson",
           "elev": 8840.0,
-          "cur": 4.0,
-          "median": 2.7,
-          "pct": 148
+          "cur": 4.2,
+          "median": 2.8,
+          "pct": 150
         }
       ]
     }
@@ -3173,11 +3173,11 @@
       },
       {
         "d": "2026-11-27",
-        "v": 2.33
+        "v": 2.34
       },
       {
         "d": "2026-11-28",
-        "v": 2.65
+        "v": 2.66
       },
       {
         "d": "2026-11-29",
@@ -3185,7 +3185,7 @@
       },
       {
         "d": "2026-11-30",
-        "v": 2.74
+        "v": 2.75
       },
       {
         "d": "2026-12-01",
@@ -3201,15 +3201,15 @@
       },
       {
         "d": "2026-12-04",
-        "v": 3.57
+        "v": 3.56
       },
       {
         "d": "2026-12-05",
-        "v": 3.67
+        "v": 3.66
       },
       {
         "d": "2026-12-06",
-        "v": 3.67
+        "v": 3.66
       },
       {
         "d": "2026-12-07",
@@ -3225,15 +3225,23 @@
       },
       {
         "d": "2026-12-10",
-        "v": 3.85
+        "v": 3.84
       },
       {
         "d": "2026-12-11",
-        "v": 3.94
+        "v": 3.96
       },
       {
         "d": "2026-12-12",
-        "v": 3.9
+        "v": 3.99
+      },
+      {
+        "d": "2026-12-13",
+        "v": 4.04
+      },
+      {
+        "d": "2026-12-14",
+        "v": 4.15
       }
     ]
   }
