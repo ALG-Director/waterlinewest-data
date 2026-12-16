@@ -2,7 +2,7 @@
   "module": "snowpack_basins",
   "title": "Upper Colorado Basin Snowpack",
   "as_of": "2026-12-14",
-  "generated_at_display": "December 15, 2026, 3:46 AM Arizona time",
+  "generated_at_display": "December 15, 2026, 11:31 PM Arizona time",
   "normals_window": "1991-2020",
   "min_normal_years": 10,
   "method": "Basin index = sum(current SWE) / sum(per-station 1991-2020 median SWE) across reporting SNOTEL stations with at least 10 years of record in that window. Current values and history are pulled from the NRCS AWDB REST /data endpoint; medians are computed by WaterLineWest.",
@@ -11,11 +11,11 @@
   "provisional": true,
   "compiled": {
     "label": "Entire Upper Colorado",
-    "index_pct": 90,
-    "display_value": "90%",
+    "index_pct": 91,
+    "display_value": "91%",
     "note": "of median",
     "band": "near",
-    "current_swe_in": 480.6,
+    "current_swe_in": 481.4,
     "median_swe_in": 531.6,
     "sites": 117
   },
@@ -357,9 +357,9 @@
     {
       "name": "Upper Colorado-Dolores",
       "huc4": "1403",
-      "index_pct": 87,
+      "index_pct": 88,
       "band": "near",
-      "current_swe_in": 21.7,
+      "current_swe_in": 21.8,
       "median_swe_in": 24.9,
       "sites_reporting": 6,
       "distribution_pct": {
@@ -407,9 +407,9 @@
           "triplet": "572:UT:SNTL",
           "name": "Lasal Mountain",
           "elev": 9580.0,
-          "cur": 3.6,
+          "cur": 3.7,
           "median": 3.5,
-          "pct": 103
+          "pct": 106
         },
         {
           "triplet": "739:CO:SNTL",
@@ -426,7 +426,7 @@
       "huc4": "1404",
       "index_pct": 90,
       "band": "near",
-      "current_swe_in": 77.0,
+      "current_swe_in": 77.1,
       "median_swe_in": 86.0,
       "sites_reporting": 20,
       "distribution_pct": {
@@ -458,9 +458,9 @@
           "triplet": "521:UT:SNTL",
           "name": "Hewinta",
           "elev": 9510.0,
-          "cur": 1.5,
+          "cur": 2.2,
           "median": 2.7,
-          "pct": 56
+          "pct": 81
         },
         {
           "triplet": "468:WY:SNTL",
@@ -530,9 +530,9 @@
           "triplet": "1162:UT:SNTL",
           "name": "Blacks Fork Jct",
           "elev": 8880.0,
-          "cur": 2.9,
+          "cur": 2.2,
           "median": 2.5,
-          "pct": 118
+          "pct": 90
         },
         {
           "triplet": "353:WY:SNTL",
@@ -578,9 +578,9 @@
           "triplet": "765:WY:SNTL",
           "name": "Snider Basin",
           "elev": 8080.0,
-          "cur": 2.9,
+          "cur": 3.0,
           "median": 3.4,
-          "pct": 85
+          "pct": 88
         },
         {
           "triplet": "509:WY:SNTL",
@@ -744,12 +744,12 @@
       "huc4": "1406",
       "index_pct": 143,
       "band": "above",
-      "current_swe_in": 97.7,
+      "current_swe_in": 98.0,
       "median_swe_in": 68.3,
       "sites_reporting": 20,
       "distribution_pct": {
         "min": 36,
-        "q25": 81,
+        "q25": 82,
         "median": 100,
         "q75": 120,
         "max": 227
@@ -792,33 +792,33 @@
           "triplet": "566:UT:SNTL",
           "name": "Lakefork #1",
           "elev": 10120.0,
-          "cur": 6.8,
+          "cur": 7.0,
           "median": 4.0,
-          "pct": 170
+          "pct": 175
         },
         {
           "triplet": "742:UT:SNTL",
           "name": "Seeley Creek",
           "elev": 9900.0,
-          "cur": 4.8,
+          "cur": 4.3,
           "median": 4.0,
-          "pct": 120
+          "pct": 108
         },
         {
           "triplet": "643:UT:SNTL",
           "name": "Mosby Mtn.",
           "elev": 9550.0,
-          "cur": 6.3,
+          "cur": 6.4,
           "median": 3.4,
-          "pct": 185
+          "pct": 188
         },
         {
           "triplet": "833:UT:SNTL",
           "name": "Trout Creek",
           "elev": 9440.0,
-          "cur": 3.4,
+          "cur": 3.6,
           "median": 2.4,
-          "pct": 142
+          "pct": 150
         },
         {
           "triplet": "371:UT:SNTL",
@@ -832,9 +832,9 @@
           "triplet": "543:UT:SNTL",
           "name": "Wilbur Bench",
           "elev": 9170.0,
-          "cur": 4.2,
+          "cur": 4.3,
           "median": 2.8,
-          "pct": 150
+          "pct": 154
         },
         {
           "triplet": "714:UT:SNTL",
@@ -856,25 +856,25 @@
           "triplet": "1097:UT:SNTL",
           "name": "Timberline",
           "elev": 8720.0,
-          "cur": 5.3,
+          "cur": 5.4,
           "median": 2.5,
-          "pct": 212
+          "pct": 216
         },
         {
           "triplet": "864:UT:SNTL",
           "name": "White River #1",
           "elev": 8620.0,
-          "cur": 3.1,
+          "cur": 3.0,
           "median": 3.0,
-          "pct": 103
+          "pct": 100
         },
         {
           "triplet": "1116:UT:SNTL",
           "name": "Lakefork #3",
           "elev": 8430.0,
-          "cur": 3.4,
+          "cur": 3.6,
           "median": 2.0,
-          "pct": 170
+          "pct": 180
         },
         {
           "triplet": "461:UT:SNTL",
@@ -921,9 +921,9 @@
     {
       "name": "Dirty Devil / Escalante",
       "huc4": "1407",
-      "index_pct": 101,
+      "index_pct": 104,
       "band": "near",
-      "current_swe_in": 9.9,
+      "current_swe_in": 10.2,
       "median_swe_in": 9.8,
       "sites_reporting": 4,
       "distribution_pct": {
@@ -939,9 +939,9 @@
           "triplet": "452:UT:SNTL",
           "name": "Donkey Reservoir",
           "elev": 9800.0,
-          "cur": 2.1,
+          "cur": 2.2,
           "median": 2.0,
-          "pct": 105
+          "pct": 110
         },
         {
           "triplet": "348:UT:SNTL",
@@ -963,9 +963,9 @@
           "triplet": "1149:UT:SNTL",
           "name": "Fish Lake Utah",
           "elev": 8780.0,
-          "cur": 1.7,
+          "cur": 1.9,
           "median": 2.1,
-          "pct": 81
+          "pct": 90
         }
       ]
     },
@@ -3241,7 +3241,7 @@
       },
       {
         "d": "2026-12-14",
-        "v": 4.15
+        "v": 4.14
       }
     ]
   }
